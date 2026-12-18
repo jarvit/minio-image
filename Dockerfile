@@ -31,7 +31,7 @@ ENV CGO_ENABLED=0
 # upstream: si alzano prima della compilazione, con un solo `go get` perche' la
 # risoluzione congiunta non riabbassi un modulo gia' alzato (il sorgente resta quello
 # del commit; i moduli che un binario non usa li toglie `go mod tidy`).
-ARG GO_SECURITY_BUMPS="google.golang.org/grpc@v1.84.0 github.com/rabbitmq/amqp091-go@v1.13.0 golang.org/x/crypto@v0.58.0 golang.org/x/net@v0.64.0 golang.org/x/text@v0.43.0 github.com/klauspost/compress@v1.20.5 github.com/go-jose/go-jose/v4@v4.1.6 github.com/buger/jsonparser@v1.1.2 github.com/apache/thrift@v0.24.0 go.opentelemetry.io/otel/sdk@v1.47.0 github.com/prometheus/prometheus@v0.311.3 github.com/go-openapi/swag/yamlutils@v0.27.1"
+ARG GO_SECURITY_BUMPS="google.golang.org/grpc@v1.84.0 github.com/rabbitmq/amqp091-go@v1.13.0 golang.org/x/crypto@v0.60.0 golang.org/x/net@v0.64.0 golang.org/x/text@v0.44.0 github.com/klauspost/compress@v1.20.5 github.com/go-jose/go-jose/v4@v4.1.6 github.com/buger/jsonparser@v1.1.2 github.com/apache/thrift@v0.24.0 go.opentelemetry.io/otel/sdk@v1.47.0 github.com/prometheus/prometheus@v0.311.3 github.com/go-openapi/swag/yamlutils@v0.27.1"
 
 RUN apk add --no-cache git ca-certificates
 
